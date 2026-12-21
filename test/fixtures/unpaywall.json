@@ -1,0 +1,13 @@
+{
+  "doi": "10.1234/synth.taa.2021",
+  "title": "A Synthetic Study of Temporal Anti-Aliasing",
+  "year": 2021,
+  "journal_name": "Journal of Synthetic Graphics",
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "best_oa_location": { "url": "https://publisher.example.org/article/taa.pdf", "url_for_pdf": "https://publisher.example.org/article/taa.pdf", "url_for_landing_page": "https://doi.org/10.1234/synth.taa.2021", "host_type": "publisher", "version": "publishedVersion", "license": "cc-by" },
+  "oa_locations": [
+    { "url": "https://publisher.example.org/article/taa.pdf", "url_for_pdf": "https://publisher.example.org/article/taa.pdf", "url_for_landing_page": "https://doi.org/10.1234/synth.taa.2021", "host_type": "publisher", "version": "publishedVersion", "license": "cc-by" },
+    { "url": "https://arxiv.org/pdf/2101.00001", "url_for_pdf": "https://arxiv.org/pdf/2101.00001", "url_for_landing_page": "https://arxiv.org/abs/2101.00001", "host_type": "repository", "version": "submittedVersion", "license": null }
+  ]
+}

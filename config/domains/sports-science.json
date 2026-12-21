@@ -1,0 +1,21 @@
+{
+  "id": "sports-science",
+  "name": "Sports science (strength and running)",
+  "description": "Strength training, endurance and running: exercise physiology, periodization, biomechanics, injury prevention and sports nutrition. arXiv is disabled (the field rarely publishes there); Semantic Scholar is limited to medicine, biology, psychology and education.",
+  "sources": ["openalex", "semanticscholar", "crossref", "unpaywall"],
+  "arxivCategories": [],
+  "semanticScholarFieldsOfStudy": ["Medicine", "Biology", "Psychology", "Education"],
+  "venueAliases": {
+    "msse": ["Medicine & Science in Sports & Exercise", "Medicine and Science in Sports and Exercise"],
+    "bjsm": ["British Journal of Sports Medicine"],
+    "sports med": ["Sports Medicine"],
+    "jscr": ["Journal of Strength and Conditioning Research"],
+    "ijspp": ["International Journal of Sports Physiology and Performance"],
+    "ejap": ["European Journal of Applied Physiology"],
+    "jap": ["Journal of Applied Physiology"],
+    "sjmss": ["Scandinavian Journal of Medicine & Science in Sports", "Scandinavian Journal of Medicine and Science in Sports"],
+    "ijsm": ["International Journal of Sports Medicine"],
+    "jsams": ["Journal of Science and Medicine in Sport"]
+  },
+  "exampleQueries": ["resistance training volume hypertrophy", "running economy strength training", "marathon tapering performance"]
+}

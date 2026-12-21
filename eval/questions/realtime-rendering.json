@@ -1,0 +1,154 @@
+{
+  "domain": "realtime-rendering",
+  "description": "Evaluation questions about real-time rendering. 'query' is the search sent to search_papers. 'knownSources' are known, relevant papers used to measure whether the lookup finds them. They are not an answer key: the questions have no predefined answers, and the absence of knownSources means we have no verified reference.",
+  "verification": "Every DOI in knownSources was looked up on 2026-11-02 and title/year/author checked against the registry given in verifiedVia (Crossref or DataCite).",
+  "questions": [
+    {
+      "id": "taa",
+      "question": "How does temporal anti-aliasing work, and how do you avoid ghosting?",
+      "query": "temporal anti-aliasing ghosting history rejection",
+      "knownSources": [
+        { "doi": "10.1111/cgf.14018", "title": "A Survey of Temporal Antialiasing Techniques", "year": 2020, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "svgf",
+      "question": "How can noise be removed from real-time ray tracing with very few samples per pixel?",
+      "query": "spatiotemporal variance-guided filtering real-time path tracing denoising",
+      "knownSources": [
+        { "doi": "10.1145/3105762.3105770", "title": "Spatiotemporal variance-guided filtering", "year": 2017, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "restir",
+      "question": "How can direct lighting from thousands of dynamic lights be sampled efficiently in real time?",
+      "query": "spatiotemporal reservoir resampling real-time ray tracing dynamic direct lighting",
+      "knownSources": [
+        { "doi": "10.1145/3386569.3392481", "title": "Spatiotemporal reservoir resampling for real-time ray tracing with dynamic direct lighting", "year": 2020, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "gaussian-splatting",
+      "question": "How does 3D Gaussian Splatting achieve real-time rendering of radiance fields?",
+      "query": "3D Gaussian splatting real-time radiance field rendering",
+      "knownSources": [
+        { "doi": "10.1145/3592433", "arxiv": "2308.04079", "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering", "year": 2023, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "pcss",
+      "question": "How can soft shadows with realistic penumbrae be made with shadow maps?",
+      "query": "percentage-closer soft shadows penumbra shadow maps",
+      "knownSources": [
+        { "doi": "10.1145/1187112.1187153", "title": "Percentage-closer soft shadows", "year": 2005, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "vsm",
+      "question": "How can shadow maps be filtered linearly to get smooth shadow edges?",
+      "query": "variance shadow maps filtering",
+      "knownSources": [
+        { "doi": "10.1145/1111411.1111440", "title": "Variance shadow maps", "year": 2006, "verifiedVia": "crossref" },
+        { "doi": "10.1145/2699276.2699277", "title": "Moment shadow mapping", "year": 2015, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "probes-gi",
+      "question": "How can global illumination be approximated in real time with probes?",
+      "query": "real-time global illumination light field probes irradiance",
+      "knownSources": [
+        { "doi": "10.1145/3023368.3023378", "title": "Real-time global illumination using precomputed light field probes", "year": 2017, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "neural-supersampling",
+      "question": "How are neural networks used to upscale rendered images in real time?",
+      "query": "neural supersampling real-time rendering upsampling",
+      "knownSources": [
+        { "doi": "10.1145/3386569.3392376", "title": "Neural supersampling for real-time rendering", "year": 2020, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "neural-radiance-cache",
+      "question": "How can a neural network learn indirect lighting during rendering (radiance caching)?",
+      "query": "real-time neural radiance caching path tracing",
+      "knownSources": [
+        { "doi": "10.1145/3450626.3459812", "title": "Real-time neural radiance caching for path tracing", "year": 2021, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "clustered-shading",
+      "question": "How does clustered shading handle many lights in a scene?",
+      "query": "clustered deferred and forward shading many lights",
+      "knownSources": [
+        { "doi": "10.2312/EGGH/HPG12/087-096", "title": "Clustered Deferred and Forward Shading", "year": 2012, "verifiedVia": "datacite" }
+      ]
+    },
+    {
+      "id": "oit",
+      "question": "How can transparent surfaces be rendered without sorting them?",
+      "query": "order-independent transparency stochastic transparency",
+      "knownSources": [
+        { "doi": "10.1145/1730804.1730830", "title": "Stochastic transparency", "year": 2010, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "microfacet",
+      "question": "Which microfacet models underlie physically based shading of rough surfaces?",
+      "query": "microfacet models refraction rough surfaces GGX",
+      "knownSources": [
+        { "doi": "10.2312/EGWR/EGSR07/195-206", "title": "Microfacet Models for Refraction through Rough Surfaces", "year": 2007, "verifiedVia": "datacite" }
+      ]
+    },
+    {
+      "id": "hiz",
+      "question": "How is a hierarchical Z-buffer used for visibility testing and occlusion culling?",
+      "query": "hierarchical z-buffer visibility occlusion culling",
+      "knownSources": [
+        { "doi": "10.1145/166117.166147", "title": "Hierarchical Z-buffer visibility", "year": 1993, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "instant-ngp",
+      "question": "How does multiresolution hash encoding make neural graphics primitives fast enough for interactive use?",
+      "query": "instant neural graphics primitives multiresolution hash encoding",
+      "knownSources": [
+        { "doi": "10.1145/3528223.3530127", "title": "Instant neural graphics primitives with a multiresolution hash encoding", "year": 2022, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "sky-atmosphere",
+      "question": "How are sky and atmosphere rendered physically based in real time?",
+      "query": "real-time sky atmosphere rendering scalable production",
+      "knownSources": [
+        { "doi": "10.1111/cgf.14050", "title": "A Scalable and Production Ready Sky and Atmosphere Rendering Technique", "year": 2020, "verifiedVia": "crossref" }
+      ]
+    },
+    {
+      "id": "bvh-construction",
+      "question": "How are acceleration structures (BVHs) for ray tracing built quickly on the GPU?",
+      "query": "parallel BVH construction GPU ray tracing",
+      "knownSources": [
+        { "doi": "10.2312/EGGH/HPG12/033-037", "title": "Maximizing Parallelism in the Construction of BVHs, Octrees, and k-d Trees", "year": 2012, "verifiedVia": "datacite" }
+      ]
+    },
+    {
+      "id": "ssao",
+      "question": "How is ambient occlusion computed in screen space, and what are the most common artifacts?",
+      "query": "screen-space ambient occlusion horizon-based",
+      "knownSources": []
+    },
+    {
+      "id": "virtual-geometry",
+      "question": "How can highly detailed geometry be rendered in real time with GPU-driven pipelines and meshlets?",
+      "query": "GPU-driven rendering meshlets virtualized geometry level of detail",
+      "knownSources": []
+    },
+    {
+      "id": "volumetric-fog",
+      "question": "How are volumetric fog and participating media rendered in games?",
+      "query": "real-time volumetric fog participating media rendering games",
+      "knownSources": []
+    }
+  ]
+}

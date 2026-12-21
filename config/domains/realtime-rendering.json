@@ -1,0 +1,27 @@
+{
+  "id": "realtime-rendering",
+  "name": "Real-time rendering",
+  "description": "Rendering for interactive applications and games: rasterization, real-time ray tracing, shadows, global illumination, anti-aliasing, denoising, neural methods and GPU architecture.",
+  "arxivCategories": ["cs.GR", "cs.CV"],
+  "semanticScholarFieldsOfStudy": ["Computer Science"],
+  "venueAliases": {
+    "siggraph": ["ACM Transactions on Graphics", "SIGGRAPH", "Special Interest Group on Computer Graphics"],
+    "siggraph asia": ["ACM Transactions on Graphics", "SIGGRAPH Asia"],
+    "tog": ["ACM Transactions on Graphics"],
+    "hpg": ["High-Performance Graphics", "High Performance Graphics", "Proceedings of the ACM on Computer Graphics and Interactive Techniques"],
+    "i3d": ["Interactive 3D Graphics", "I3D", "Proceedings of the ACM on Computer Graphics and Interactive Techniques"],
+    "egsr": ["Eurographics Symposium on Rendering", "Rendering Techniques", "Computer Graphics Forum"],
+    "eurographics": ["Eurographics", "Computer Graphics Forum"],
+    "cgf": ["Computer Graphics Forum"],
+    "jcgt": ["Journal of Computer Graphics Techniques"],
+    "tvcg": ["IEEE Transactions on Visualization and Computer Graphics"],
+    "pacmcgit": ["Proceedings of the ACM on Computer Graphics and Interactive Techniques"]
+  },
+  "exampleQueries": [
+    "temporal anti-aliasing",
+    "spatiotemporal variance-guided filtering",
+    "ReSTIR many-light sampling",
+    "3D Gaussian splatting real-time",
+    "virtual shadow maps"
+  ]
+}

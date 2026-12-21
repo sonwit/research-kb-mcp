@@ -1,0 +1,16 @@
+{
+  "id": "game-development",
+  "name": "Game development",
+  "description": "Example profile: game engines, procedural generation, animation, physics and game AI. Shows how to switch domain without code changes (DOMAIN_PROFILE=game-development).",
+  "arxivCategories": ["cs.GR", "cs.AI", "cs.MM", "cs.HC"],
+  "semanticScholarFieldsOfStudy": ["Computer Science"],
+  "venueAliases": {
+    "fdg": ["Foundations of Digital Games", "International Conference on the Foundations of Digital Games"],
+    "aiide": ["Artificial Intelligence and Interactive Digital Entertainment", "AIIDE"],
+    "cog": ["IEEE Conference on Games", "Computational Intelligence and Games"],
+    "tog": ["IEEE Transactions on Games"],
+    "sca": ["Symposium on Computer Animation", "Eurographics/ACM SIGGRAPH Symposium on Computer Animation"],
+    "mig": ["Motion, Interaction and Games", "Motion in Games"]
+  },
+  "exampleQueries": ["procedural content generation", "motion matching character animation", "navigation mesh pathfinding"]
+}

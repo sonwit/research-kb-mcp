@@ -1,0 +1,62 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local data: knowledge base, cache, downloaded documents and models.
+# Everything the server writes goes under KB_DATA_DIR (default data/).
+data/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Vector stores, model weights and caches, in case they end up outside data/
+models/
+.cache/
+*.onnx
+*.safetensors
+*.gguf
+*.bin
+*.faiss
+*.index
+.chroma/
+.lancedb/
+
+# Documents for import. They are usually copyrighted and must never be committed.
+# Test documents are generated in code (see test/), so the repository needs none of these.
+import/
+*.pdf
+*.epub
+*.mobi
+*.azw
+*.azw3
+*.djvu
+*.docx
+*.doc
+*.odt
+*.rtf
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Logs and eval output
+*.log
+logs/
+eval/results/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json

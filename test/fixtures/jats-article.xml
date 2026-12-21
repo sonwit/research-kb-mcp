@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mml="http://www.w3.org/1998/Math/MathML" article-type="research-article">
+  <front>
+    <journal-meta><journal-title-group><journal-title>Journal of Synthetic Sports Science</journal-title></journal-title-group></journal-meta>
+    <article-meta>
+      <article-id pub-id-type="pmcid">PMC1234567</article-id>
+      <article-id pub-id-type="doi">10.1234/synth.running.2024</article-id>
+      <title-group><article-title>A Synthetic Study of <italic>Running Economy</italic></article-title></title-group>
+      <permissions>
+        <license><license-p>Distributed under the Creative Commons Attribution 4.0 License (<ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license>
+      </permissions>
+      <abstract><p>Synthetic abstract: heavy strength training improved running economy in synthetic runners.</p></abstract>
+    </article-meta>
+  </front>
+  <body>
+    <sec><title>Introduction</title><label>1</label>
+      <p>Running economy is the oxygen cost at a given speed <xref ref-type="bibr" rid="r1">[1]</xref>.</p>
+      <sec><title>Model</title>
+        <p>The cost is modelled as <inline-formula><alternatives><tex-math>C = \dot{V}O_2 / v</tex-math><mml:math><mml:mi>C</mml:mi></mml:math></alternatives></inline-formula> per kilogram.</p>
+        <disp-formula id="e1"><label>(1)</label><alternatives><tex-math>E = \frac{1}{2} m v^2</tex-math><mml:math><mml:mi>E</mml:mi></mml:math></alternatives></disp-formula>
+        <disp-formula id="e2"><label>(2)</label><mml:math><mml:mi>P</mml:mi><mml:mo>=</mml:mo><mml:mi>F</mml:mi><mml:mi>v</mml:mi></mml:math></disp-formula>
+      </sec>
+    </sec>
+    <sec><title>Results</title>
+      <p>Economy improved after twelve weeks.
+        <table-wrap id="t1"><label>Table 1</label><caption><p>Synthetic results.</p></caption>
+          <table><thead><tr><th>Group</th><th>Change (%)</th></tr></thead><tbody><tr><td>Strength</td><td>-4.1</td></tr><tr><td>Control</td><td>0.3</td></tr></tbody></table>
+        </table-wrap>
+      </p>
+      <fig id="f1"><label>Figure 1</label><caption><p>Synthetic oxygen cost curve.</p></caption><graphic xlink:href="f1.jpg"/></fig>
+      <list list-type="bullet"><list-item><p>Squats twice a week</p></list-item><list-item><p>Plyometrics once a week</p></list-item></list>
+    </sec>
+    <sec sec-type="ref-list"><title>References</title><ref-list><ref id="r1"><mixed-citation>Someone (2010) An old synthetic paper.</mixed-citation></ref></ref-list></sec>
+  </body>
+  <back>
+    <ack><title>Acknowledgements</title><p>Thanks to synthetic volunteers.</p></ack>
+    <ref-list><ref id="r2"><mixed-citation>Another (2011).</mixed-citation></ref></ref-list>
+    <app-group><app><title>Appendix A</title><p>Training log details.</p></app></app-group>
+  </back>
+</article>

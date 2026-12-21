@@ -1,0 +1,8 @@
+{
+  "offset": 0,
+  "next": 2,
+  "data": [
+    { "isInfluential": true, "intents": ["methodology"], "citingPaper": { "paperId": "cccccccccccccccccccccccccccccccccccccccc", "externalIds": { "DOI": "10.1234/citing.one" }, "title": "Citing Paper One", "year": 2023, "venue": "Synthetic Conf", "authors": [ { "name": "Hal Henvis" } ], "citationCount": 2 } },
+    { "isInfluential": false, "intents": [], "citingPaper": { "paperId": "dddddddddddddddddddddddddddddddddddddddd", "externalIds": {}, "title": "Citing Paper Two", "year": 2024, "authors": [], "citationCount": 0 } }
+  ]
+}

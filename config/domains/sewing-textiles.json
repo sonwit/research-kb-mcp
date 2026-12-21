@@ -1,0 +1,17 @@
+{
+  "id": "sewing-textiles",
+  "name": "Sewing and textiles",
+  "description": "Sewing, pattern making, textiles and clothing: fabric properties, seams, fit and production. arXiv is disabled; Semantic Scholar is limited to materials science, engineering, art and business.",
+  "sources": ["openalex", "semanticscholar", "crossref", "unpaywall"],
+  "arxivCategories": [],
+  "semanticScholarFieldsOfStudy": ["Materials Science", "Engineering", "Art", "Business"],
+  "venueAliases": {
+    "trj": ["Textile Research Journal"],
+    "jti": ["Journal of the Textile Institute"],
+    "ctrj": ["Clothing and Textiles Research Journal"],
+    "ijcst": ["International Journal of Clothing Science and Technology"],
+    "fashion and textiles": ["Fashion and Textiles"],
+    "ijfdte": ["International Journal of Fashion Design, Technology and Education"]
+  },
+  "exampleQueries": ["garment pattern making", "seam strength woven fabric", "garment fit body measurements"]
+}

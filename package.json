@@ -1,0 +1,52 @@
+{
+  "name": "shelf-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP server for research lookup (OpenAlex, Semantic Scholar, Crossref, Unpaywall, arXiv) and a private knowledge base with hybrid search and citations.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:sonwit/research-kb-mcp",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "bin": {
+    "shelf-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "config"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval": "tsx eval/run.ts",
+    "eval:kb": "tsx eval/run.ts --kb --file eval/questions/kb-retrieval.json",
+    "e2e": "tsx scripts/e2e.ts",
+    "pdf-report": "tsx scripts/pdf-report.ts",
+    "kb:reembed": "tsx src/reindex.ts",
+    "rerank-bench": "tsx scripts/rerank-bench.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "better-sqlite3": "^13.0.3",
+    "fast-xml-parser": "^5.12.0",
+    "fflate": "^0.8.3",
+    "sqlite-vec": "^0.1.9",
+    "undici": "^7.30.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.20.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5"
+  },
+  "optionalDependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  }
+}

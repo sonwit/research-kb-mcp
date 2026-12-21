@@ -1,0 +1,19 @@
+{
+  "id": "ai-agents",
+  "name": "AI agents and language models",
+  "description": "Language models as agents: tool use, planning, Model Context Protocol (MCP), multi-agent systems, evaluation and AI-assisted programming.",
+  "arxivCategories": ["cs.AI", "cs.CL", "cs.LG", "cs.SE", "cs.MA"],
+  "semanticScholarFieldsOfStudy": ["Computer Science"],
+  "venueAliases": {
+    "neurips": ["Neural Information Processing Systems", "NeurIPS"],
+    "icml": ["International Conference on Machine Learning"],
+    "iclr": ["International Conference on Learning Representations"],
+    "acl": ["Association for Computational Linguistics", "Annual Meeting of the Association for Computational Linguistics"],
+    "emnlp": ["Empirical Methods in Natural Language Processing"],
+    "naacl": ["North American Chapter of the Association for Computational Linguistics"],
+    "aaai": ["AAAI Conference on Artificial Intelligence"],
+    "ijcai": ["International Joint Conference on Artificial Intelligence"],
+    "aamas": ["Autonomous Agents and Multiagent Systems", "Autonomous Agents and Multi-Agent Systems"]
+  },
+  "exampleQueries": ["tool use language model agents", "model context protocol", "LLM agent evaluation benchmark"]
+}

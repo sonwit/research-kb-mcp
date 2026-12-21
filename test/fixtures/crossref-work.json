@@ -1,0 +1,85 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message": {
+    "DOI": "10.1234/synth.taa.2021",
+    "title": [
+      "A Synthetic Study of Temporal Anti-Aliasing"
+    ],
+    "author": [
+      {
+        "given": "Ada",
+        "family": "Testesen",
+        "ORCID": "https://orcid.org/0000-0000-0000-0001"
+      },
+      {
+        "given": "Bo",
+        "family": "Prøve"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          7,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Synthetic Graphics"
+    ],
+    "type": "journal-article",
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Synthetic abstract from Crossref.</jats:p>",
+    "URL": "https://doi.org/10.1234/synth.taa.2021",
+    "is-referenced-by-count": 38,
+    "references-count": 30,
+    "license": [
+      {
+        "URL": "https://www.example-publisher.org/tdm/userlicense/1.0/",
+        "content-version": "tdm",
+        "delay-in-days": 0
+      },
+      {
+        "URL": "http://creativecommons.org/licenses/by/4.0/",
+        "content-version": "vor",
+        "delay-in-days": 0
+      }
+    ],
+    "relation": {
+      "has-preprint": [
+        {
+          "id-type": "arxiv",
+          "id": "2101.00001",
+          "asserted-by": "subject"
+        }
+      ],
+      "is-supplemented-by": [
+        {
+          "id-type": "uri",
+          "id": "https://zenodo.org/records/123456",
+          "asserted-by": "subject"
+        }
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref1",
+        "DOI": "10.1234/synth.shadow.2019",
+        "doi-asserted-by": "publisher"
+      },
+      {
+        "key": "ref2",
+        "author": "Someone A.",
+        "year": "2010",
+        "unstructured": "A. Someone. 2010. An Older Synthetic Paper on Reprojection. Synthetic Journal 1, 1-10."
+      },
+      {
+        "key": "ref3",
+        "article-title": "Synthetic Motion Vectors",
+        "journal-title": "Synthetic Letters",
+        "year": "2015"
+      }
+    ]
+  }
+}

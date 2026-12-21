@@ -1,0 +1,43 @@
+# Local PDF parsing with Docling (docling-serve). The MCP server calls it over HTTP.
+#
+#   docker compose up -d docling      # starts the service (downloads the formula model the first time)
+#   docker compose logs -f docling
+#
+# The service only listens on localhost. The models live in a named volume, so they are downloaded once.
+# Switch to ghcr.io/docling-project/docling-serve-cu128 (or similar) if you have an NVIDIA GPU.
+
+x-docling-image: &docling-image quay.io/docling-project/docling-serve-cpu:v1.38.2
+
+services:
+  # One-off job: downloads the model Docling uses to turn formulas into LaTeX
+  # (not included in the image). Skips the download if the model is already in the volume.
+  docling-models:
+    image: *docling-image
+    command: ["docling-tools", "models", "download-hf-repo", "ibm-granite/granite-docling-258M"]
+    volumes:
+      - docling-models:/opt/app-root/src/.cache/docling/models
+    restart: "no"
+
+  docling:
+    image: *docling-image
+    depends_on:
+      docling-models:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:5001:5001"
+    environment:
+      DOCLING_SERVE_ENABLE_UI: "false"
+      # Long PDFs with formula enrichment can take many minutes on CPU.
+      DOCLING_SERVE_MAX_SYNC_WAIT: "900"
+    volumes:
+      - docling-models:/opt/app-root/src/.cache/docling/models
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:5001/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+
+volumes:
+  docling-models:

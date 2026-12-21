@@ -1,0 +1,37 @@
+{
+  "total": 2,
+  "offset": 0,
+  "data": [
+    {
+      "paperId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "externalIds": { "DOI": "10.1234/synth.taa.2021", "ArXiv": "2101.00001", "CorpusId": 1 },
+      "title": "A Synthetic Study of Temporal Anti-Aliasing",
+      "abstract": "Synthetic abstract from Semantic Scholar. Code: https://github.com/example/synthetic-taa.",
+      "venue": "J. Synth. Graph.",
+      "publicationVenue": { "name": "Journal of Synthetic Graphics", "type": "journal" },
+      "year": 2021,
+      "publicationDate": "2021-07-01",
+      "publicationTypes": ["JournalArticle"],
+      "authors": [ { "name": "Ada Testesen" }, { "name": "Bo Prøve" } ],
+      "citationCount": 44,
+      "influentialCitationCount": 6,
+      "referenceCount": 30,
+      "isOpenAccess": true,
+      "openAccessPdf": { "url": "https://arxiv.org/pdf/2101.00001", "status": "GREEN", "license": "CCBY" },
+      "fieldsOfStudy": ["Computer Science"]
+    },
+    {
+      "paperId": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "externalIds": { "ArXiv": "2202.00002" },
+      "title": "Neural Synthetic Denoising for Real-Time Path Tracing",
+      "abstract": null,
+      "venue": "",
+      "year": 2022,
+      "authors": [ { "name": "Dag Data" } ],
+      "citationCount": 3,
+      "influentialCitationCount": 0,
+      "isOpenAccess": true,
+      "openAccessPdf": { "url": "https://arxiv.org/pdf/2202.00002", "status": "GREEN", "license": null }
+    }
+  ]
+}

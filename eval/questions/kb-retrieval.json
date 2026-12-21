@@ -1,0 +1,671 @@
+{
+  "description": "Retrieval evaluation for search_knowledge. The corpus is openly licensed arXiv papers on real-time rendering, pinned to one version each. Only IDs and licenses are kept here; the full text is fetched when the evaluation runs. Every question with coverage has one expected paper and the places in it (innermost section heading and pages) that answer the question, including appendices and supplements. Questions with expect = null are not covered by the corpus and are used to measure a relevance threshold.",
+  "corpus": [
+    {
+      "arxiv": "2308.04079",
+      "version": "v1",
+      "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseCheckedAt": "2026-12-07"
+    },
+    {
+      "arxiv": "2403.17888",
+      "version": "v3",
+      "title": "2D Gaussian Splatting for Geometrically Accurate Radiance Fields",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseCheckedAt": "2026-12-07"
+    },
+    {
+      "arxiv": "2301.05262",
+      "version": "v1",
+      "title": "Neural Shadow Mapping",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseCheckedAt": "2026-12-07"
+    },
+    {
+      "arxiv": "2302.06468",
+      "version": "v1",
+      "title": "Fast Real-Time Shading for Polygonal Hair",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseCheckedAt": "2026-12-07"
+    },
+    {
+      "arxiv": "2204.01287",
+      "version": "v1",
+      "title": "Software Rasterization of 2 Billion Points in Real Time",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseCheckedAt": "2026-12-07"
+    },
+    {
+      "arxiv": "2304.07338",
+      "version": "v1",
+      "title": "Photon Field Networks for Dynamic Real-Time Volumetric Global Illumination",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "licenseCheckedAt": "2026-12-07"
+    }
+  ],
+  "questions": [
+    {
+      "id": "gs-covariance",
+      "lang": "en",
+      "question": "Why does 3D Gaussian Splatting store a scale vector and a quaternion instead of optimizing the covariance matrix directly?",
+      "expect": {
+        "arxiv": "2308.04079",
+        "locations": [
+          {
+            "section": "Differentiable 3D Gaussian Splatting",
+            "pages": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gs-densify",
+      "lang": "en",
+      "question": "When are Gaussians cloned and when are they split during optimization?",
+      "expect": {
+        "arxiv": "2308.04079",
+        "locations": [
+          {
+            "section": "Adaptive Control of Gaussians",
+            "pages": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gs-tile-sort",
+      "lang": "en",
+      "question": "How are splats binned into 16x16 screen tiles and sorted with a 64-bit key?",
+      "expect": {
+        "arxiv": "2308.04079",
+        "locations": [
+          {
+            "section": "Fast Differentiable Rasterizer for Gaussians",
+            "pages": [
+              6
+            ]
+          },
+          {
+            "section": "Details of the Rasterizer",
+            "pages": [
+              13
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gs-numerical",
+      "lang": "en",
+      "question": "How is division by zero avoided when opacities are reconstructed in the backward pass?",
+      "expect": {
+        "arxiv": "2308.04079",
+        "locations": [
+          {
+            "section": "Details of the Rasterizer",
+            "pages": [
+              14
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gs-memory",
+      "lang": "no",
+      "question": "Hvor mye GPU-minne kan treningen av store scener kreve med Gaussian splatting?",
+      "expect": {
+        "arxiv": "2308.04079",
+        "locations": [
+          {
+            "section": "Limitations",
+            "pages": [
+              11
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gs-warmup",
+      "lang": "no",
+      "question": "Hvorfor starter optimeringen av gaussene med lavere bildeoppløsning?",
+      "expect": {
+        "arxiv": "2308.04079",
+        "locations": [
+          {
+            "section": "Implementation",
+            "pages": [
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2dgs-ray-splat",
+      "lang": "en",
+      "question": "How does 2D Gaussian splatting compute the exact intersection between a camera ray and a splat instead of using an affine projection?",
+      "expect": {
+        "arxiv": "2403.17888",
+        "locations": [
+          {
+            "section": "Splatting",
+            "pages": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2dgs-degenerate",
+      "lang": "en",
+      "question": "What happens when a 2D Gaussian disk is seen edge-on, and how is it kept from disappearing during rasterization?",
+      "expect": {
+        "arxiv": "2403.17888",
+        "locations": [
+          {
+            "section": "Splatting",
+            "pages": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2dgs-regularization",
+      "lang": "en",
+      "question": "Which regularization terms concentrate the splats along each ray and align their normals with the surface?",
+      "expect": {
+        "arxiv": "2403.17888",
+        "locations": [
+          {
+            "section": "Training",
+            "pages": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2dgs-mesh",
+      "lang": "no",
+      "question": "Hvordan trekkes et trekantnett ut fra de rekonstruerte 2D-gaussene?",
+      "expect": {
+        "arxiv": "2403.17888",
+        "locations": [
+          {
+            "section": "Implementation",
+            "pages": [
+              5,
+              6
+            ]
+          },
+          {
+            "section": "Ablations",
+            "pages": [
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2dgs-glass",
+      "lang": "en",
+      "question": "Why does 2D Gaussian splatting struggle with semi-transparent surfaces such as glass?",
+      "expect": {
+        "arxiv": "2403.17888",
+        "locations": [
+          {
+            "section": "Conclusion",
+            "pages": [
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nsm-features",
+      "lang": "en",
+      "question": "Which screen-space buffers are fed to the network that predicts shadows, and how were they chosen?",
+      "expect": {
+        "arxiv": "2301.05262",
+        "locations": [
+          {
+            "section": "Feature selection",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "section": "Feature engineering",
+            "pages": [
+              10
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nsm-perturb",
+      "lang": "en",
+      "question": "How does the training loss make the predicted shadows temporally stable without motion vectors?",
+      "expect": {
+        "arxiv": "2301.05262",
+        "locations": [
+          {
+            "section": "Loss function and temporal stability",
+            "pages": [
+              4
+            ]
+          },
+          {
+            "section": "Temporal loss",
+            "pages": [
+              10
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nsm-unet",
+      "lang": "en",
+      "question": "How was the UNet made fast enough for real time, for example by quantization and removing skip connections?",
+      "expect": {
+        "arxiv": "2301.05262",
+        "locations": [
+          {
+            "section": "Network architecture and optimizations",
+            "pages": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nsm-penumbra",
+      "lang": "no",
+      "question": "Hvordan brukes et anslag av halvskyggens bredde til å bestemme hvor dypt nettverket må være?",
+      "expect": {
+        "arxiv": "2301.05262",
+        "locations": [
+          {
+            "section": "Network depth optimizations",
+            "pages": [
+              6,
+              7
+            ]
+          },
+          {
+            "section": "Model estimating penumbra",
+            "pages": [
+              7
+            ]
+          },
+          {
+            "section": "Network depth optimization",
+            "pages": [
+              11,
+              12
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nsm-training-pairs",
+      "lang": "en",
+      "question": "How are the supervised training pairs for the shadow network generated, and why is MSAA not used?",
+      "expect": {
+        "arxiv": "2301.05262",
+        "locations": [
+          {
+            "section": "Supervised training pairs",
+            "pages": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nsm-limitations",
+      "lang": "no",
+      "question": "Hvilke begrensninger har nevrale skyggekart som en skjermromsmetode?",
+      "expect": {
+        "arxiv": "2301.05262",
+        "locations": [
+          {
+            "section": "Limitations",
+            "pages": [
+              8
+            ]
+          },
+          {
+            "section": "Limitations and future work",
+            "pages": [
+              15,
+              16,
+              17
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hair-transmittance",
+      "lang": "en",
+      "question": "How is the occlusion of light by surrounding hair strands approximated per vertex with spherical harmonics?",
+      "expect": {
+        "arxiv": "2302.06468",
+        "locations": [
+          {
+            "section": "Per-vertex near field transmittance",
+            "pages": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hair-far-field",
+      "lang": "en",
+      "question": "How is the hair phase function integrated against far-field lighting stored as spherical harmonics?",
+      "expect": {
+        "arxiv": "2302.06468",
+        "locations": [
+          {
+            "section": "Integration over the far field",
+            "pages": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hair-lut",
+      "lang": "no",
+      "question": "Hvor stor er oppslagsteksturen for fasefunksjonen i hårshadingen, og hvor mange SH-koeffisienter brukes?",
+      "expect": {
+        "arxiv": "2302.06468",
+        "locations": [
+          {
+            "section": "Implementation",
+            "pages": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hair-lobes",
+      "lang": "en",
+      "question": "Which lobes make up the scattering function of a single hair fiber in the Marschner model?",
+      "expect": {
+        "arxiv": "2302.06468",
+        "locations": [
+          {
+            "section": "The single hair phase function",
+            "pages": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pts-pipeline",
+      "lang": "en",
+      "question": "How does the basic pipeline assign batches of points to compute workgroups and reject occluded points early?",
+      "expect": {
+        "arxiv": "2204.01287",
+        "locations": [
+          {
+            "section": "Basic Rendering Pipeline",
+            "pages": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pts-precision",
+      "lang": "en",
+      "question": "How are point coordinates quantized to 10, 20 or 30 bits to reduce memory bandwidth?",
+      "expect": {
+        "arxiv": "2204.01287",
+        "locations": [
+          {
+            "section": "Adaptive Vertex Precision",
+            "pages": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pts-prefetch",
+      "lang": "en",
+      "question": "Why does manual pre-fetching of point data speed up the software rasterizer?",
+      "expect": {
+        "arxiv": "2204.01287",
+        "locations": [
+          {
+            "section": "Vertex Pre-Fetching",
+            "pages": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pts-vr",
+      "lang": "no",
+      "question": "Hvor mye mer ytelse krever punktsky-rendering i VR, og hvordan løses det?",
+      "expect": {
+        "arxiv": "2204.01287",
+        "locations": [
+          {
+            "section": "Virtual Reality Rendering",
+            "pages": [
+              6,
+              7
+            ]
+          },
+          {
+            "section": "VR Performance",
+            "pages": [
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pts-morton",
+      "lang": "no",
+      "question": "Hvorfor gir sortering av punktene etter Morton-kode bedre ytelse?",
+      "expect": {
+        "arxiv": "2204.01287",
+        "locations": [
+          {
+            "section": "The Impact of Vertex Ordering",
+            "pages": [
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pts-lod",
+      "lang": "en",
+      "question": "How are layered level-of-detail structures for point clouds supported by the software rasterizer?",
+      "expect": {
+        "arxiv": "2204.01287",
+        "locations": [
+          {
+            "section": "Level-of-Detail Rendering",
+            "pages": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pf-multiphase",
+      "lang": "en",
+      "question": "How are photon maps for several phase function parameters generated in one pass?",
+      "expect": {
+        "arxiv": "2304.07338",
+        "locations": [
+          {
+            "section": "Multi-Phase Photon Tracing",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "section": "Algorithm 1 Multi-phase photon tracing in heterogeneous media",
+            "pages": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pf-knn",
+      "lang": "en",
+      "question": "What is the staggered KNN schedule used for when training the photon field?",
+      "expect": {
+        "arxiv": "2304.07338",
+        "locations": [
+          {
+            "section": "Staggered KNN Schedule",
+            "pages": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pf-target-encoding",
+      "lang": "no",
+      "question": "Hvordan normaliseres radiansverdiene før fotonfelt-nettverket trenes?",
+      "expect": {
+        "arxiv": "2304.07338",
+        "locations": [
+          {
+            "section": "Target Encoding",
+            "pages": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pf-noise",
+      "lang": "en",
+      "question": "Why does the photon field approach not suffer from stochastic noise like a path tracer does?",
+      "expect": {
+        "arxiv": "2304.07338",
+        "locations": [
+          {
+            "section": "Stochastic Noise",
+            "pages": [
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pf-kernels",
+      "lang": "en",
+      "question": "Which rendering kernels does the neural path tracer use to combine direct illumination with the photon field prediction?",
+      "expect": {
+        "arxiv": "2304.07338",
+        "locations": [
+          {
+            "section": "Rendering",
+            "pages": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "none-taa",
+      "lang": "en",
+      "question": "How does temporal anti-aliasing reject stale history samples to avoid ghosting?",
+      "expect": null
+    },
+    {
+      "id": "none-restir",
+      "lang": "en",
+      "question": "How does ReSTIR use reservoir resampling to sample thousands of dynamic lights?",
+      "expect": null
+    },
+    {
+      "id": "none-csm",
+      "lang": "no",
+      "question": "Hvordan fungerer kaskaderte skyggekart for store utendørsscener?",
+      "expect": null
+    },
+    {
+      "id": "none-clustered",
+      "lang": "en",
+      "question": "How does clustered forward shading assign lights to view-space clusters?",
+      "expect": null
+    },
+    {
+      "id": "none-bvh",
+      "lang": "no",
+      "question": "Hvordan bygges en BVH raskt på GPU for strålesporing?",
+      "expect": null
+    },
+    {
+      "id": "none-virtual-texturing",
+      "lang": "en",
+      "question": "How does virtual texturing stream texture pages on demand?",
+      "expect": null
+    },
+    {
+      "id": "none-sourdough",
+      "lang": "en",
+      "question": "How do you bake sourdough bread with a crispy crust?",
+      "expect": null
+    }
+  ]
+}

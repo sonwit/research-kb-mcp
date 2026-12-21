@@ -1,0 +1,46 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.7.0",
+  "name": "synthetic-paper",
+  "body": {
+    "children": [
+      { "$ref": "#/texts/0" }, { "$ref": "#/texts/1" }, { "$ref": "#/texts/2" }, { "$ref": "#/texts/3" },
+      { "$ref": "#/texts/4" }, { "$ref": "#/texts/5" }, { "$ref": "#/texts/6" }, { "$ref": "#/pictures/0" },
+      { "$ref": "#/texts/8" }, { "$ref": "#/tables/0" }, { "$ref": "#/texts/10" }, { "$ref": "#/groups/0" },
+      { "$ref": "#/texts/13" }, { "$ref": "#/texts/14" }, { "$ref": "#/texts/15" }, { "$ref": "#/texts/16" }
+    ]
+  },
+  "groups": [
+    { "self_ref": "#/groups/0", "label": "list", "content_layer": "body", "children": [ { "$ref": "#/texts/11" }, { "$ref": "#/texts/12" } ] }
+  ],
+  "texts": [
+    { "self_ref": "#/texts/0", "label": "page_header", "content_layer": "furniture", "prov": [ { "page_no": 1 } ], "text": "arXiv:2101.00001v2 [cs.GR]" },
+    { "self_ref": "#/texts/1", "label": "section_header", "level": 1, "content_layer": "body", "prov": [ { "page_no": 1 } ], "text": "A Synthetic Study of Temporal Anti-Aliasing" },
+    { "self_ref": "#/texts/2", "label": "section_header", "level": 1, "content_layer": "body", "prov": [ { "page_no": 1 } ], "text": "1 Introduction" },
+    { "self_ref": "#/texts/3", "label": "text", "content_layer": "body", "prov": [ { "page_no": 1 } ], "text": "Temporal anti-aliasing reuses samples from previous frames. History rejection prevents ghosting when the scene changes." },
+    { "self_ref": "#/texts/4", "label": "section_header", "level": 2, "content_layer": "body", "prov": [ { "page_no": 2 } ], "text": "1.1 Reprojection" },
+    { "self_ref": "#/texts/5", "label": "formula", "content_layer": "body", "prov": [ { "page_no": 2 } ], "text": "c_t = \\alpha x_t + (1 - \\alpha) c_{t-1}", "orig": "𝑐𝑡 = 𝛼𝑥𝑡 + (1 − 𝛼)𝑐𝑡−1" },
+    { "self_ref": "#/texts/6", "label": "formula", "content_layer": "body", "prov": [ { "page_no": 2 } ], "text": "", "orig": "𝑤 = exp(−𝜎 𝑑)" },
+    { "self_ref": "#/texts/7", "label": "caption", "content_layer": "body", "prov": [ { "page_no": 2 } ], "text": "Figure 1: Ghosting artefacts with and without clamping." },
+    { "self_ref": "#/texts/8", "label": "section_header", "level": 6, "content_layer": "body", "prov": [ { "page_no": 3 } ], "text": "A Synthetic Study of Temporal Anti-Aliasing • 3" },
+    { "self_ref": "#/texts/9", "label": "caption", "content_layer": "body", "prov": [ { "page_no": 3 } ], "text": "Table 1: Synthetic timings." },
+    { "self_ref": "#/texts/10", "label": "text", "content_layer": "body", "prov": [ { "page_no": 3 } ], "text": "Neighbourhood clamping limits the history colour to the local colour box." },
+    { "self_ref": "#/texts/11", "label": "list_item", "content_layer": "body", "prov": [ { "page_no": 3 } ], "text": "Variance clipping" },
+    { "self_ref": "#/texts/12", "label": "list_item", "content_layer": "body", "prov": [ { "page_no": 3 } ], "text": "Motion vector dilation" },
+    { "self_ref": "#/texts/13", "label": "section_header", "level": 1, "content_layer": "body", "prov": [ { "page_no": 4 } ], "text": "References" },
+    { "self_ref": "#/texts/14", "label": "list_item", "content_layer": "body", "prov": [ { "page_no": 4 } ], "text": "[1] Someone. A cited synthetic paper. 2010." },
+    { "self_ref": "#/texts/15", "label": "section_header", "level": 1, "content_layer": "body", "prov": [ { "page_no": 5 } ], "text": "A Appendix" },
+    { "self_ref": "#/texts/16", "label": "page_footer", "content_layer": "body", "prov": [ { "page_no": 5 } ], "text": "5" }
+  ],
+  "pictures": [
+    { "self_ref": "#/pictures/0", "label": "picture", "content_layer": "body", "prov": [ { "page_no": 2 } ], "captions": [ { "$ref": "#/texts/7" } ], "children": [ { "$ref": "#/texts/7" } ] }
+  ],
+  "tables": [
+    {
+      "self_ref": "#/tables/0", "label": "table", "content_layer": "body", "prov": [ { "page_no": 3 } ],
+      "captions": [ { "$ref": "#/texts/9" } ], "children": [ { "$ref": "#/texts/9" } ],
+      "data": { "num_rows": 2, "num_cols": 2, "grid": [ [ { "text": "Method" }, { "text": "ms" } ], [ { "text": "TAA" }, { "text": "0.4" } ] ] }
+    }
+  ],
+  "pages": { "1": {}, "2": {}, "3": {}, "4": {}, "5": {} }
+}

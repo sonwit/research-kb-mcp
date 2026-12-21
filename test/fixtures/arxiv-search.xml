@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <entry>
+    <id>http://arxiv.org/abs/2101.00001v2</id>
+    <title>A Synthetic Study of
+      Temporal Anti-Aliasing</title>
+    <summary>Synthetic abstract from arXiv about temporal anti-aliasing.</summary>
+    <published>2021-01-04T10:00:00Z</published>
+    <author><name>Ada Testesen</name></author>
+    <author><name>Bo Prøve</name></author>
+    <arxiv:doi>10.1234/synth.taa.2021</arxiv:doi>
+    <arxiv:comment>12 pages. Code: https://github.com/example/synthetic-taa</arxiv:comment>
+    <arxiv:journal_ref>Journal of Synthetic Graphics 3(2), 2021</arxiv:journal_ref>
+    <link href="https://arxiv.org/abs/2101.00001v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.00001v2" rel="related" type="application/pdf" title="pdf"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.00003v1</id>
+    <title>Synthetic Virtual Shadow Maps</title>
+    <summary>Synthetic abstract about virtual shadow maps.</summary>
+    <published>2023-03-01T00:00:00Z</published>
+    <author><name>Gro Grafikk</name></author>
+    <link href="https://arxiv.org/pdf/2303.00003v1" rel="related" type="application/pdf" title="pdf"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+</feed>

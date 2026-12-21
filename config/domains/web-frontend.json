@@ -1,0 +1,18 @@
+{
+  "id": "web-frontend",
+  "name": "Web development (frontend)",
+  "description": "Frontend development: performance and load time, browser rendering, accessibility, user interfaces, frameworks and software engineering for the web.",
+  "arxivCategories": ["cs.SE", "cs.HC", "cs.PL"],
+  "semanticScholarFieldsOfStudy": ["Computer Science"],
+  "venueAliases": {
+    "chi": ["CHI Conference on Human Factors in Computing Systems", "Human Factors in Computing Systems"],
+    "uist": ["User Interface Software and Technology"],
+    "www": ["The Web Conference", "ACM Web Conference", "World Wide Web Conference"],
+    "icse": ["International Conference on Software Engineering"],
+    "fse": ["Foundations of Software Engineering", "ESEC/FSE"],
+    "oopsla": ["OOPSLA", "Object-Oriented Programming, Systems, Languages, and Applications"],
+    "tochi": ["ACM Transactions on Computer-Human Interaction"],
+    "assets": ["ASSETS", "Computers and Accessibility"]
+  },
+  "exampleQueries": ["web performance core web vitals", "accessibility single-page applications", "javascript framework rendering performance"]
+}

@@ -1,0 +1,52 @@
+{
+  "meta": { "count": 3 },
+  "results": [
+    {
+      "id": "https://openalex.org/W100",
+      "doi": "https://doi.org/10.1234/SYNTH.TAA.2021",
+      "display_name": "A Synthetic Study of Temporal Anti-Aliasing",
+      "publication_year": 2021,
+      "publication_date": "2021-07-01",
+      "type": "article",
+      "primary_location": { "source": { "display_name": "Journal of Synthetic Graphics", "type": "journal" } },
+      "locations": [
+        { "is_oa": false, "landing_page_url": "https://doi.org/10.1234/synth.taa.2021", "pdf_url": null, "license": null, "version": "publishedVersion", "source": { "display_name": "Journal of Synthetic Graphics", "type": "journal" } },
+        { "is_oa": true, "landing_page_url": "https://arxiv.org/abs/2101.00001", "pdf_url": "https://arxiv.org/pdf/2101.00001", "license": "cc-by", "version": "submittedVersion", "source": { "display_name": "arXiv (Cornell University)", "type": "repository" } }
+      ],
+      "authorships": [
+        { "author": { "display_name": "Ada Testesen", "orcid": "https://orcid.org/0000-0000-0000-0001" } },
+        { "author": { "display_name": "Bo Prøve" } }
+      ],
+      "cited_by_count": 40,
+      "counts_by_year": [ { "year": 2023, "cited_by_count": 15 }, { "year": 2022, "cited_by_count": 20 }, { "year": 2021, "cited_by_count": 5 } ],
+      "open_access": { "is_oa": true, "oa_status": "green", "oa_url": "https://arxiv.org/pdf/2101.00001" },
+      "is_retracted": false,
+      "abstract_inverted_index": { "Synthetic": [0], "abstract": [1], "about": [2], "temporal": [3], "anti-aliasing.": [4] },
+      "referenced_works_count": 2
+    },
+    {
+      "id": "https://openalex.org/W200",
+      "doi": "https://doi.org/10.1234/synth.shadow.2019",
+      "display_name": "Synthetic Shadow Maps Revisited",
+      "publication_year": 2019,
+      "type": "article",
+      "primary_location": { "source": { "display_name": "High-Performance Graphics", "type": "conference" } },
+      "locations": [],
+      "authorships": [ { "author": { "display_name": "Cy Kontroll" } } ],
+      "cited_by_count": 12,
+      "open_access": { "is_oa": false, "oa_status": "closed" },
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W300",
+      "doi": "https://doi.org/10.9999/other.same.title",
+      "display_name": "A Synthetic Study of Temporal Anti-Aliasing",
+      "publication_year": 2021,
+      "type": "erratum",
+      "primary_location": { "source": { "display_name": "Journal of Synthetic Graphics", "type": "journal" } },
+      "authorships": [],
+      "cited_by_count": 0,
+      "is_retracted": false
+    }
+  ]
+}

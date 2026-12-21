@@ -1,0 +1,25 @@
+{
+  "status": "ok",
+  "message": {
+    "items": [
+      {
+        "DOI": "10.1234/synth.taa.2021",
+        "title": ["A Synthetic Study of Temporal Anti-Aliasing"],
+        "author": [ { "given": "Ada", "family": "Testesen" }, { "given": "Bo", "family": "Prøve" } ],
+        "issued": { "date-parts": [[2021, 7, 1]] },
+        "container-title": ["Journal of Synthetic Graphics"],
+        "type": "journal-article",
+        "is-referenced-by-count": 38
+      },
+      {
+        "DOI": "10.1234/synth.lod.2017",
+        "title": ["Synthetic Level of Detail for Real-Time Terrain"],
+        "author": [ { "given": "Fia", "family": "Fjell" } ],
+        "issued": { "date-parts": [[2017]] },
+        "container-title": ["Proceedings of the Synthetic Symposium on Interactive 3D Graphics"],
+        "type": "proceedings-article",
+        "is-referenced-by-count": 7
+      }
+    ]
+  }
+}

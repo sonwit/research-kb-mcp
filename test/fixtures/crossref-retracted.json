@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "message": {
+    "DOI": "10.1234/synth.retracted.2015",
+    "title": ["RETRACTED: A Synthetic Paper That Was Withdrawn"],
+    "author": [ { "given": "Eve", "family": "Feil" } ],
+    "issued": { "date-parts": [[2015, 3]] },
+    "container-title": ["Synthetic Letters"],
+    "type": "journal-article",
+    "is-referenced-by-count": 150,
+    "license": [ { "URL": "https://www.example-publisher.org/tdm/userlicense/1.0/", "content-version": "tdm" } ],
+    "updated-by": [
+      { "DOI": "10.1234/synth.correction", "type": "correction", "label": "Correction", "source": "retraction-watch", "updated": { "date-parts": [[2016, 1, 5]], "date-time": "2016-01-05T00:00:00Z" } },
+      { "DOI": "10.1234/synth.retraction", "type": "retraction", "label": "Retraction", "source": "retraction-watch", "updated": { "date-parts": [[2018, 2, 2]], "date-time": "2018-02-02T00:00:00Z" } }
+    ],
+    "relation": {}
+  }
+}
